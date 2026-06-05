@@ -1,0 +1,101 @@
+title,price,rating,category,available,scraped_at
+The Midnight Library,9.5,1,Mystery,0,2026-06-01 14:00
+Project Hail Mary,30.91,5,Historical Fiction,1,2026-06-02 14:00
+Educated,19.96,4,Science,1,2026-06-03 14:00
+Where the Crawdads Sing,31.98,3,Romance,1,2026-06-04 14:00
+The Vanishing Half,37.98,5,Fantasy,1,2026-06-05 14:00
+Anxious People,16.06,3,Childrens,1,2026-06-01 14:00
+The Invisible Life,28.13,5,Travel,1,2026-06-02 14:00
+Piranesi,32.6,3,Crime,0,2026-06-03 14:00
+Mexican Gothic,36.22,5,Poetry,0,2026-06-04 14:00
+The Four Winds,22.73,1,Nonfiction,1,2026-06-05 14:00
+Hamnet,36.04,5,Mystery,0,2026-06-01 14:00
+The Song of Achilles,25.34,5,Historical Fiction,1,2026-06-02 14:00
+Circe,28.44,2,Science,0,2026-06-03 14:00
+The Night Circus,30.33,3,Romance,1,2026-06-04 14:00
+The Goldfinch,29.91,3,Fantasy,1,2026-06-05 14:00
+Commonwealth,11.86,1,Childrens,1,2026-06-01 14:00
+Homegoing,39.34,5,Travel,1,2026-06-02 14:00
+Lincoln in the Bardo,24.99,4,Crime,0,2026-06-03 14:00
+My Brilliant Friend,35.78,4,Poetry,1,2026-06-04 14:00
+Olive Kitteridge,23.57,5,Nonfiction,0,2026-06-05 14:00
+Normal People,16.17,3,Mystery,1,2026-06-01 14:00
+Conversations with Friends,23.27,4,Historical Fiction,1,2026-06-02 14:00
+Beautiful Boy,24.7,4,Science,1,2026-06-03 14:00
+Shuggie Bain,28.18,3,Romance,1,2026-06-04 14:00
+The Corrections,30.77,5,Fantasy,1,2026-06-05 14:00
+White Teeth,30.41,4,Childrens,1,2026-06-01 14:00
+The Power,24.28,2,Travel,1,2026-06-02 14:00
+Station Eleven,30.96,3,Crime,1,2026-06-03 14:00
+A Little Life,20.19,3,Poetry,1,2026-06-04 14:00
+The Road,22.91,4,Nonfiction,1,2026-06-05 14:00
+No Country for Old Men,35.81,4,Mystery,1,2026-06-01 14:00
+Blood Meridian,32.31,5,Historical Fiction,1,2026-06-02 14:00
+Beloved,17.01,4,Science,1,2026-06-03 14:00
+The Color Purple,28.6,4,Romance,1,2026-06-04 14:00
+Their Eyes Were Watching God,25.84,4,Fantasy,1,2026-06-05 14:00
+Invisible Man,35.02,4,Childrens,1,2026-06-01 14:00
+Native Son,15.7,3,Travel,1,2026-06-02 14:00
+The Brief Wondrous Life,23.7,4,Crime,1,2026-06-03 14:00
+In the Time of Butterflies,33.46,5,Poetry,1,2026-06-04 14:00
+Things Fall Apart,14.49,3,Nonfiction,1,2026-06-05 14:00
+Americanah,33.99,4,Mystery,1,2026-06-01 14:00
+Purple Hibiscus,29.6,4,Historical Fiction,1,2026-06-02 14:00
+Half of a Yellow Sun,26.89,4,Science,1,2026-06-03 14:00
+Pachinko,17.11,4,Romance,1,2026-06-04 14:00
+The Kite Runner,22.13,5,Fantasy,1,2026-06-05 14:00
+A Thousand Splendid Suns,33.16,3,Childrens,1,2026-06-01 14:00
+The Glass Palace,15.98,2,Travel,1,2026-06-02 14:00
+The White Tiger,33.03,4,Crime,1,2026-06-03 14:00
+Q and A,31.91,5,Poetry,0,2026-06-04 14:00
+An Equal Music,32.25,5,Nonfiction,1,2026-06-05 14:00
+A Suitable Boy,33.61,4,Mystery,1,2026-06-01 14:00
+The Shadow of the Wind,34.87,5,Historical Fiction,1,2026-06-02 14:00
+The Alchemist,18.94,3,Science,1,2026-06-03 14:00
+Love in the Time of Cholera,30.43,5,Romance,1,2026-06-04 14:00
+One Hundred Years of Solitude,15.55,3,Fantasy,1,2026-06-05 14:00
+The House of the Spirits,20.39,3,Childrens,1,2026-06-01 14:00
+Like Water for Chocolate,15.63,2,Travel,1,2026-06-02 14:00
+The Tin Drum,18.28,4,Crime,1,2026-06-03 14:00
+Perfume,25.32,4,Poetry,1,2026-06-04 14:00
+The Reader,35.1,4,Nonfiction,1,2026-06-05 14:00
+All Quiet on the Western Front,34.13,4,Mystery,1,2026-06-01 14:00
+Siddhartha,14.12,3,Historical Fiction,1,2026-06-02 14:00
+Steppenwolf,37.07,5,Science,0,2026-06-03 14:00
+Demian,31.95,4,Romance,1,2026-06-04 14:00
+Narcissus and Goldmund,21.41,4,Fantasy,1,2026-06-05 14:00
+The Trial,17.58,4,Childrens,1,2026-06-01 14:00
+The Castle,25.09,4,Travel,1,2026-06-02 14:00
+The Metamorphosis,19.55,4,Crime,1,2026-06-03 14:00
+Amerika,15.88,1,Poetry,1,2026-06-04 14:00
+Doctor Zhivago,20.85,1,Nonfiction,1,2026-06-05 14:00
+The Master and Margarita,18.01,4,Mystery,1,2026-06-01 14:00
+Life and Fate,20.54,3,Historical Fiction,1,2026-06-02 14:00
+The Idiot,29.04,3,Science,1,2026-06-03 14:00
+The Brothers Karamazov,15.64,3,Romance,1,2026-06-04 14:00
+Crime and Punishment,37.0,4,Fantasy,1,2026-06-05 14:00
+Dead Souls,32.62,4,Childrens,1,2026-06-01 14:00
+Oblomov,38.99,5,Travel,1,2026-06-02 14:00
+The Cherry Orchard,11.05,1,Crime,1,2026-06-03 14:00
+Uncle Vanya,28.28,4,Poetry,1,2026-06-04 14:00
+The Seagull,32.34,4,Nonfiction,1,2026-06-05 14:00
+Three Sisters,31.96,4,Mystery,1,2026-06-01 14:00
+War and Peace Part 2,39.29,5,Historical Fiction,1,2026-06-02 14:00
+Resurrection,14.24,1,Science,1,2026-06-03 14:00
+Hadji Murat,27.93,5,Romance,1,2026-06-04 14:00
+The Cossacks,24.81,2,Fantasy,1,2026-06-05 14:00
+After the Ball,26.45,2,Childrens,0,2026-06-01 14:00
+Childhood Boyhood Youth,19.42,4,Travel,0,2026-06-02 14:00
+Fathers and Sons,26.94,5,Crime,1,2026-06-03 14:00
+Rudin,24.12,3,Poetry,1,2026-06-04 14:00
+On the Eve,36.45,5,Nonfiction,1,2026-06-05 14:00
+Home of the Gentry,32.71,5,Mystery,1,2026-06-01 14:00
+The Torrents of Spring,25.71,4,Historical Fiction,1,2026-06-02 14:00
+Mumu,25.4,5,Science,1,2026-06-03 14:00
+Notes from Underground,26.67,4,Romance,1,2026-06-04 14:00
+Poor Folk,22.37,4,Fantasy,0,2026-06-05 14:00
+The Double,21.73,5,Childrens,0,2026-06-01 14:00
+The Gambler,23.29,3,Travel,1,2026-06-02 14:00
+The Possessed,14.57,3,Crime,0,2026-06-03 14:00
+The Adolescent,18.24,3,Poetry,1,2026-06-04 14:00
+Raw Youth,31.61,3,Nonfiction,1,2026-06-05 14:00
